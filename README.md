@@ -6,7 +6,9 @@ I have a strong interest in developing cross-platform games with C++ or Rust.
 <div align=left> 
 <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white">  
 <img src="https://img.shields.io/badge/rust-%23000000.svg?style=flat-square&logo=rust&logoColor=white">  
+<img src="https://img.shields.io/badge/OpenGL-%235586A4.svg?style=flat-square&logo=opengl&logoColor=white&logoSize=auto">
 <img src="https://img.shields.io/badge/Vulkan-AC162C.svg?style=flat-square&logo=vulkan&logoColor=white&logoSize=auto">
+<img src="https://img.shields.io/badge/WebGPU-%23143F6B.svg?style=flat-square&logo=webgpu&logoColor=white&logoSize=auto">
 <br>
 
 <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white">
