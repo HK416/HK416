@@ -1,4 +1,5 @@
-👋 Hi there! I'm a student game developer using C++, Rust, and Vulkan.  
+👋 Hi there! I'm a graphics developer using C++, Rust and Vulkan RT. 
+Building large-scale digital twin solutions with server-side rendering & WebRTC H.264 streaming.
 I have a strong interest in developing cross-platform games with C++ or Rust.
 
 ### Skills
