@@ -11,7 +11,7 @@ I have a strong interest in developing cross-platform games with C++ or Rust.
 <img src="https://img.shields.io/badge/WebGPU-%23143F6B.svg?style=flat-square&logo=webgpu&logoColor=white&logoSize=auto">
 <br>
 
-<img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white">
+<img src="https://img.shields.io/badge/WebRTC-333?logo=webrtc&logoColor=fff&style=flat-square" alt="WebRTC Badge">
 <img src="https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white">
 <img src="https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white">
 </div>
